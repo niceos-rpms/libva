@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/intel/libva"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND HPND-sell-variant AND ICU"
+          }
+        }
+      ],
+      "name": "libva",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libva"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.23.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d0539d37d823d8bd7587e68321be0dfab728586b1cb1dfa069faca2863901a3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "992b89e9dc503072b5ed5be4d3e6672a84aed38f49331c5b3fa2b6e8ef950022"
+        }
+      ],
+      "purl": "pkg:rpm/libva@2.23.0-1",
+      "type": "library",
+      "version": "2.23.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b10aceb30e93ddf13b2030eb70079574ba437be9b3b76065caf28a72c07e23e7"
+        }
+      ],
+      "name": "libva-2.23.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/intel/libva/archive/2.23.0/libva-2.23.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libva-2.23.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/intel/libva"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND HPND-sell-variant AND ICU"
+          }
+        }
+      ],
+      "name": "libva",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libva"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.23.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d0539d37d823d8bd7587e68321be0dfab728586b1cb1dfa069faca2863901a3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "992b89e9dc503072b5ed5be4d3e6672a84aed38f49331c5b3fa2b6e8ef950022"
+        }
+      ],
+      "purl": "pkg:rpm/libva@2.23.0-1",
+      "type": "library",
+      "version": "2.23.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

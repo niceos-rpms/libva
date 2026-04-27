@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libva-2.23.0.tar.gz",
+      "gost12": "2f8d3be9ea801210f9f5e7bbf3ffca67dcf20c9770ce26d2d903217f44c6a458",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libva-2.23.0.tar.gz",
+      "remote_url": "https://github.com/intel/libva/archive/2.23.0/libva-2.23.0.tar.gz",
+      "sha256": "b10aceb30e93ddf13b2030eb70079574ba437be9b3b76065caf28a72c07e23e7",
+      "size": 304617,
+      "token": "https://github.com/intel/libva/archive/2.23.0/libva-2.23.0.tar.gz",
+      "wanted": "libva-2.23.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libva",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.23.0-1",
+    "name": "libva",
+    "release": "1",
+    "version": "2.23.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libva.spec",
+    "gost12": "baeebe2f52dbd7f8b898642171da091b35f5fdbbef3c1c0b5eca003dba5ca3d3",
+    "preprocessed_sha256": "402475cae44d3fafc777830597671b1c7cf55f92dc5d9c021b46d461fe33bf5c",
+    "sha256": "5d0539d37d823d8bd7587e68321be0dfab728586b1cb1dfa069faca2863901a3"
+  }
+}
